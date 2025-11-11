@@ -20,7 +20,7 @@ class Phone(Field):
         self.value = value         
     
     def is_valid_number(self, value):
-        return len(value) == 10 and all(p.isdigit() for p in value)
+        return len(value) == 10 and value.isdigit()
     
 class Record:
     def __init__(self, name):
